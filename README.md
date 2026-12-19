@@ -17,7 +17,7 @@
   </a>
 </p>
 
-Em meu Hub você encontrará Engenharia de Software em **.NET**, **Go** e **TS**, estou sempre explorando novos Produtos, Design de sistemas, Agentes de IA, e aplicações Full Stack, sejam Desktop ou Mobile.
+Aqui para explorar e desenvolver minhas ideias
 
 <div align="center">
   
