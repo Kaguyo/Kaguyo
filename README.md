@@ -17,7 +17,9 @@
   </a>
 </p>
 
-Aqui para explorar e desenvolver minhas ideias
+Aqui para explorar e desenvolver minhas ideias:
+
+<br>
 
 <div align="center">
   
