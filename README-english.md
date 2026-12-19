@@ -17,7 +17,7 @@
   </a>
 </p>
 
-Here to explore and develop my ideas
+My most inspirational Projects:
 
 <div align="center">
   
