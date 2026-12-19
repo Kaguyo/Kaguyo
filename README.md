@@ -17,7 +17,7 @@
   </a>
 </p>
 
-Aqui para explorar e desenvolver minhas ideias:
+Meus projetos favoritos:
 
 <br>
 
